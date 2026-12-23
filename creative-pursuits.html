@@ -18,8 +18,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#ffffff}
-a{color:inherit}a:hover{color:#c8502f}
+body{margin:0;background:#ffffff;overflow-x:hidden}
+a{color:inherit}a:hover{color:#2f4f9e}
+.sky{position:relative;isolation:isolate}.sky::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:#eef3f9 url(images/sky.jpg) center/cover no-repeat;z-index:-1}
 @media (max-width:1100px){.board{height:auto !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.board figure{position:static !important;width:auto !important}.board img{height:auto !important}.free{position:static !important}}
 @media (max-width:860px){.two-col{grid-template-columns:minmax(0,1fr) !important}}
 @media (max-width:520px){.board{grid-template-columns:minmax(0,1fr) !important}.wrap{padding-left:22px !important;padding-right:22px !important}.nav-links{gap:18px !important}}
@@ -32,6 +33,11 @@ main img{max-width:100% !important;height:auto !important}
 main.wrap, main section, main > div{max-width:100% !important}
 main.wrap{width:auto !important;height:auto !important}
 body *{max-width:100% !important}
+body section, body section > div{width:auto !important;height:auto !important;box-sizing:border-box}
+#education,#impact,#photos{padding-left:22px !important;padding-right:22px !important}
+#education > div,#impact > div{padding-left:0 !important;padding-right:0 !important}
+.photo-row img{height:200px !important}
+#photos{padding-top:24px !important}
 }
 @media (max-width:520px){main .board{grid-template-columns:minmax(0,1fr) !important}}
 </style>
@@ -39,21 +45,23 @@ body *{max-width:100% !important}
 <body>
 <div style="width: 100%; background: #ffffff; color: #1c2541; font-family: Jost, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; line-height: 1.7">
 
+<div class="sky">
 <nav aria-label="Main" class="wrap" style="max-width: 1120px; margin: 0 auto; padding: 26px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 24px">
 <a href="index.html" style="font-family: Jost, sans-serif; font-size: 17px; letter-spacing: .24em; text-transform: uppercase; line-height: 1; padding: 14px 0; color: #1f2f5c; text-decoration: none"><span style="font-weight: 300">Tess</span> <span style="font-weight: 600">Billo</span></a>
 <div class="nav-links" style="display: flex; gap: 36px; font-family: Jost, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; line-height: 1">
 <a href="index.html" style="padding: 16px 0 9px; text-decoration: none; color: #1f2f5c">Home</a>
 <a href="experience.html" style="padding: 16px 0 9px; text-decoration: none; color: #1f2f5c">Experience</a>
-<a href="creative-pursuits.html" aria-current="page" style="padding: 16px 0 6px; text-decoration: none; color: #1f2f5c; font-weight: 600; border-bottom: 3px solid #e8b23a">Creative pursuits</a>
+<a href="creative-pursuits.html" aria-current="page" style="padding: 16px 0 6px; text-decoration: none; color: #1f2f5c; font-weight: 600; border-bottom: 3px solid #2f4f9e">Creative pursuits</a>
 </div>
 </nav>
 
-<header style="text-align: center; padding: 72px 24px 0; height: 181px">
+<header style="text-align: center; padding: 72px 24px 72px">
 <h1 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: .16em; text-transform: uppercase; color: #1f2f5c">Creative pursuits</h1>
 <p style="margin: 22px auto 0; max-width: 40ch; font-weight: 300; font-size: 21px; line-height: 1.5">Appreciating beauty when I can, creating it when I must.</p>
 
 </header>
-<div aria-hidden="true" style="height: 1px; background: rgba(31,47,92,.3)"></div>
+</div>
+
 
 <main class="wrap" style="max-width: 1120px; margin: 0 auto; padding: 80px 40px 112px; width: 1120px; height: 3587px; position: relative">
 <section style="margin-top: 0px">
@@ -85,8 +93,8 @@ body *{max-width:100% !important}
 <figure style="margin: 0; position: absolute; left: 723px; top: 18px; width: 415px; height: 623px"><img src="images/museum-sunset.jpg" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 1920 / 2560"></figure></div>
 </section><img class="free" src="images/park-evening.jpg" alt="" width="1221" height="842" style="position: absolute; left: 662px; top: 3245px; max-width: 100%; height: 371px; display: block; object-fit: cover; width: 538px; aspect-ratio: 1221 / 842"></main>
 
-<div aria-hidden="true" style="height: 1px; background: rgba(31,47,92,.3)"></div>
-<section id="contact" class="wrap two-col" style="max-width: 1120px; margin: 0 auto; padding: 80px 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end">
+
+<section id="contact" class="wrap two-col sky" style="max-width: 1120px; margin: 0 auto; padding: 80px 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end">
 <h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); line-height: 1; letter-spacing: .12em; text-transform: uppercase; color: #1f2f5c">Let’s talk</h2>
 <div style="display: flex; flex-direction: column; font-size: 22px; line-height: 1.2">
 <a href="mailto:tessbillo9@gmail.com" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); text-decoration: none">tessbillo9@gmail.com <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Email</small></a>
