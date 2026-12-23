@@ -33,12 +33,30 @@ main.wrap, main section, main > div{max-width:100% !important}
 main.wrap{width:auto !important;height:auto !important}
 body *{max-width:100% !important}
 body section, body section > div{width:auto !important;height:auto !important;box-sizing:border-box}
+body header, body nav{width:auto !important;height:auto !important;box-sizing:border-box}
+img.leaf, img.vine{display:none !important}
+#connection img.leaf{display:block !important;position:static !important;width:44px !important;height:auto !important;margin:0 auto !important}
+#connection img.leaf-above{margin-bottom:24px !important}
+#connection img.leaf-below{margin-top:32px !important}
+#connection p{height:auto !important;width:auto !important}
 #education,#impact,#photos{padding-left:22px !important;padding-right:22px !important}
 #education > div,#impact > div{padding-left:0 !important;padding-right:0 !important}
-.photo-row img{height:200px !important}
-#photos{padding-top:24px !important}
+.photo-row{display:block !important;column-count:2;column-gap:12px}
+.photo-row img{height:auto !important;aspect-ratio:auto !important;object-fit:contain !important;margin:0 0 12px !important;break-inside:avoid}
+#impact,#photos{padding:0 !important}
+#photos{padding-top:0 !important;margin-bottom:48px !important}
+#education{padding-top:0 !important}
+#education h2{margin-left:0 !important;margin-right:0 !important}
 }
 @media (max-width:520px){main .board{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:1100px){
+main .board{gap:20px !important;align-items:start}
+main .board figure{display:contents !important}
+main .board img[src$="wax-bust.jpg"]{order:1}
+main .board img[src$="wax-busts-table.jpg"]{order:2}
+main .board img[src$="wax-busts-window.jpg"]{order:3}
+main .board img{margin:0 !important}
+}
 </style>
 </head>
 <body>
@@ -54,26 +72,28 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 </div>
 </nav>
 
-<header style="text-align: center; padding: 72px 24px 72px">
+<header style="text-align: center; padding: 72px 24px 72px; width: 1232px; height: 134px; position: relative">
 <h1 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: .16em; text-transform: uppercase; color: #1f2f5c">Experience</h1>
 <p style="margin: 22px auto 0; max-width: 40ch; font-weight: 300; font-size: 21px; line-height: 1.5">Career coaching, workforce development, research and teaching, from Boston to Biarritz.</p>
 
 </header>
-</div>
-<main class="wrap" style="max-width: 1120px; margin: 0 auto; padding: 0 40px">
 
-<section id="roles" style="padding: 80px 0 72px; width: 1107px; height: 1185px">
+
+</div>
+<main class="wrap" style="max-width: 1120px; margin: 0 auto; padding: 0 40px; width: 1131px; height: 1371px">
+
+<section id="roles" style="padding: 80px 0 72px; width: 1114px; height: 1069px; position: relative">
 <h2 style="margin: 0 0 36px; font-family: Jost, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: .2em; text-transform: uppercase; color: #1f2f5c">Roles</h2>
 <article class="role" style="display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 30px 0; border-top: 1px solid rgba(31,47,92,.3)">
 <p style="margin: 6px 0 0; font-family: Jost, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: #545d78">2025 — Present</p>
 <div>
 <h3 style="margin: 0; font-family: Jost, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; letter-spacing: .02em; color: #1c2541">Program Manager</h3>
 <p style="margin: 2px 0 12px; font-style: italic; color: #2f4f9e">Career Pathways Initiative (CPI), Cambridge, MA</p>
-<p style="margin: 0; max-width: 64ch; width: 680px">Primary point of contact and 1:1 career coach for 50+ first-generation, low-income Fellows at Harvard, Columbia, Middlebury College and other universities. Built CPI’s personalized coaching approach (goal setting, networking, application strategy, mock interviews) to give each Fellow a clear roadmap and the social capital to navigate recruiting. Secured new university partnerships, launched a Student Ambassador program, co-designed and led career workshops, and created resources including a finance and consulting recruiting guide and case interview workshops.</p>
+<p style="margin: 0; max-width: 64ch; width: 680px">Primary point of contact and 1:1 career coach for 50+ first-generation, low-income Fellows at Harvard, Columbia, Middlebury College and other universities. Built personalized coaching approach (goal setting, networking, application strategy, mock interviews) to give each Fellow a clear roadmap and the social capital to navigate recruiting. Secured new university partnerships, launched a Student Ambassador program, co-designed and led career workshops, and created resources including a finance and consulting recruiting guide and case interview workshops.</p>
 </div><div class="prints cpi-stats" style="grid-column: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 4px">
 <div><b style="display: block; font-family: Jost, sans-serif; font-weight: 300; font-size: 48px; line-height: 1; letter-spacing: -.01em; color: #2f4f9e; margin-bottom: 8px">50+</b><span style="display: block; font-size: 15px; line-height: 1.45; color: #545d78">first-generation, low-income Fellows coached one-on-one</span></div>
 <div><b style="display: block; font-family: Jost, sans-serif; font-weight: 300; font-size: 48px; line-height: 1; letter-spacing: -.01em; color: #2f4f9e; margin-bottom: 8px">61%</b><span style="display: block; font-size: 15px; line-height: 1.45; color: #545d78">enrollment increase from the Student Ambassador program I launched</span></div>
-<div><b style="display: block; font-family: Jost, sans-serif; font-weight: 300; font-size: 48px; line-height: 1; letter-spacing: -.01em; color: #2f4f9e; margin-bottom: 8px">150+</b><span style="display: block; font-size: 15px; line-height: 1.45; color: #545d78">average attendees at the career workshops I lead</span></div>
+<div><b style="display: block; font-family: Jost, sans-serif; font-weight: 300; font-size: 48px; line-height: 1; letter-spacing: -.01em; color: #2f4f9e; margin-bottom: 8px">150+</b><span style="display: block; font-size: 15px; line-height: 1.45; color: #545d78">average attendees at the Career Prep Series workshops I've co-developed and led</span></div>
 </div>
 </article>
 <article class="role" style="display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 30px 0; border-top: 1px solid rgba(31,47,92,.3)">
@@ -96,7 +116,7 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 <p style="margin: 6px 0 0; font-family: Jost, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: #545d78">2023 — 2024</p>
 <div>
 <h3 style="margin: 0; font-family: Jost, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.3; letter-spacing: .02em; color: #1c2541">English Language Assistant</h3>
-<p style="margin: 2px 0 12px; font-style: italic; color: #2f4f9e">Teaching Assistant Program in France, Bayonne FR</p>
+<p style="margin: 2px 0 12px; font-style: italic; color: #2f4f9e">Teaching Assistant Program in France (TAPIF), Bayonne FR</p>
 <p style="margin: 0; max-width: 64ch">The school’s first-ever English assistant. Built the program from scratch with local teachers, designing 10 learning modules for grades K–5 and teaching around 360 students across 12 classrooms each week.</p>
 </div>
 </article>
@@ -107,8 +127,8 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 
 
 
-</main><section id="education" style="padding: 48px 0 112px; width: 1280px; height: 663px">
-<section id="impact" style="padding: 48px 0 80px; padding-right: 48px; padding-left: 48px; height: 342px; width: 1161px">
+</main><section id="education" style="padding: 48px 0 112px; width: 1280px; height: 635px">
+<section id="impact" style="padding: 48px 0 80px; padding-right: 48px; padding-left: 48px; height: 329px; width: 1159px; position: relative">
 
 <section id="photos" style="padding: 72px 0 48px; width: 1184px; height: 279px; padding-right: 0px; padding-left: 0px"><div class="photo-row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px">
 <img src="images/cpi-presenting.jpg" alt="Tess presenting a What is CPI? slide at a Career Pathways Initiative workshop" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: 0% 50%">
@@ -134,11 +154,12 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 
 
 
-<section id="contact" class="wrap two-col sky" style="max-width: 1120px; margin: 0 auto; padding: 80px 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end">
-<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); line-height: 1; letter-spacing: .12em; text-transform: uppercase; color: #1f2f5c">Let’s talk</h2>
+<section id="contact" class="wrap two-col sky" style="max-width: 1120px; margin: 0 auto; padding: 88px 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end">
+<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(40px, 6vw, 68px); line-height: 1; letter-spacing: .12em; text-transform: uppercase; color: #1f2f5c">Let’s talk</h2>
 <div style="display: flex; flex-direction: column; font-size: 22px; line-height: 1.2">
 <a href="mailto:tessbillo9@gmail.com" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); text-decoration: none">tessbillo9@gmail.com <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Email</small></a>
-<a href="https://www.linkedin.com/in/tess-billo/" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); border-bottom: 1px solid rgba(31,47,92,.3); text-decoration: none">LinkedIn <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Profile ↗</small></a>
+<a href="https://www.linkedin.com/in/tess-billo/" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); text-decoration: none">LinkedIn <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Profile ↗</small></a>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); border-bottom: 1px solid rgba(31,47,92,.3)">Boston, Massachusetts <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Based in</small></div>
 </div>
 </section>
 

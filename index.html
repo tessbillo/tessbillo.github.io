@@ -75,7 +75,7 @@ body{margin:0;background:#ffffff;overflow-x:hidden}
 a{color:inherit}a:hover{color:#2f4f9e}
 .sky{position:relative;isolation:isolate}.sky::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:#eef3f9 url(images/sky.jpg) center/cover no-repeat;z-index:-1}
 @media (max-width:860px){.skill-boxes{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.two-col{grid-template-columns:minmax(0,1fr) !important}.skill-boxes{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.portrait{order:-1}}
-@media (max-width:520px){.skill-boxes{grid-template-columns:minmax(0,1fr) !important}.wrap{padding-left:22px !important;padding-right:22px !important}.nav-links{gap:18px !important}}
+@media (max-width:520px){.skill-boxes{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:14px !important}.skill-boxes > div{padding:18px 14px 12px !important}.skill-boxes p{font-size:14px !important;letter-spacing:.1em !important;margin-bottom:10px !important;padding-bottom:8px !important;border-bottom-width:2px !important}.skill-boxes li{font-size:14px !important;padding:6px 0 !important}.wrap{padding-left:22px !important;padding-right:22px !important}.nav-links{gap:18px !important}}
 /* Phones and small screens: stack hand-placed photos in a simple grid */
 @media (max-width:1100px){
 main .board{width:auto !important;height:auto !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;align-items:start}
@@ -86,12 +86,30 @@ main.wrap, main section, main > div{max-width:100% !important}
 main.wrap{width:auto !important;height:auto !important}
 body *{max-width:100% !important}
 body section, body section > div{width:auto !important;height:auto !important;box-sizing:border-box}
+body header, body nav{width:auto !important;height:auto !important;box-sizing:border-box}
+img.leaf, img.vine{display:none !important}
+#connection img.leaf{display:block !important;position:static !important;width:44px !important;height:auto !important;margin:0 auto !important}
+#connection img.leaf-above{margin-bottom:24px !important}
+#connection img.leaf-below{margin-top:32px !important}
+#connection p{height:auto !important;width:auto !important}
 #education,#impact,#photos{padding-left:22px !important;padding-right:22px !important}
 #education > div,#impact > div{padding-left:0 !important;padding-right:0 !important}
-.photo-row img{height:200px !important}
-#photos{padding-top:24px !important}
+.photo-row{display:block !important;column-count:2;column-gap:12px}
+.photo-row img{height:auto !important;aspect-ratio:auto !important;object-fit:contain !important;margin:0 0 12px !important;break-inside:avoid}
+#impact,#photos{padding:0 !important}
+#photos{padding-top:0 !important;margin-bottom:48px !important}
+#education{padding-top:0 !important}
+#education h2{margin-left:0 !important;margin-right:0 !important}
 }
 @media (max-width:520px){main .board{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:1100px){
+main .board{gap:20px !important;align-items:start}
+main .board figure{display:contents !important}
+main .board img[src$="wax-bust.jpg"]{order:1}
+main .board img[src$="wax-busts-table.jpg"]{order:2}
+main .board img[src$="wax-busts-window.jpg"]{order:3}
+main .board img{margin:0 !important}
+}
 </style>
 </head>
 <body>
@@ -107,7 +125,7 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 </div>
 </nav>
 
-<header style="text-align: center; padding: 128px 24px 128px">
+<header style="text-align: center; padding: 128px 24px 128px; width: 1232px; height: 185px">
 <h1 style="margin: 0; font-family: Jost, sans-serif; font-size: clamp(44px, 7vw, 84px); line-height: 1; letter-spacing: .14em; text-transform: uppercase; color: #1f2f5c"><span style="font-weight: 300">Tess</span> <span style="font-weight: 600">Billo</span></h1>
 
 <p style="margin: 26px auto 0; max-width: 34ch; font-weight: 300; font-size: 22px; line-height: 1.5">Connecting people to opportunity and each other.&nbsp;</p>
@@ -116,27 +134,28 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 <a href="https://www.linkedin.com/in/tess-billo/" style="padding: 14px 23px; border: 1px solid #1f2f5c; color: #1f2f5c; text-decoration: none">LinkedIn ↗</a>
 </div>
 </header>
+
 </div>
 
 
 <main class="wrap" style="max-width: 1120px; margin: 0 auto; padding: 0 40px">
 
-<section id="about" class="two-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: center; padding: 112px 0">
+<section id="about" class="two-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: center; padding: 112px 0; position: relative; width: 1120px; height: 608px">
 <div>
 <p style="margin: 0 0 6px; font-family: Jost, sans-serif; font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: #1f2f5c"><span style="font-weight: 400">Tess</span> <span style="font-weight: 600">Billo</span></p>
 <h2 style="margin: 0 0 24px; font-family: Jost, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: .2em; text-transform: uppercase; color: #1f2f5c">About</h2>
-<p style="margin: 0 0 16px">I’m a Program Manager at the Career Pathways Initiative (CPI), where I’m the go-to mentor for 50+ first-generation and low-income college students at Harvard, Columbia, Middlebury and beyond. I help each of them find a direction, build the relationships that open doors, and walk into recruiting with a clear roadmap and the confidence to use it.</p>
-<p style="margin: 0 0 16px">My path here has always run through people. At the International Institute of New England, I helped refugees and asylum-seekers find work by building relationships with local employers who could see their strengths. In Bayonne, France, I became my school’s first-ever English teaching assistant and built its English program from scratch. Most recently, I did freelance research for an early-stage sustainable investment fund, profiling prospective investors and mapping who to reach out to, so the founder walked into every investor call prepared and ready to make real connections.</p>
+<p style="margin: 0 0 16px">I’m a Program Manager at the Career Pathways Initiative (CPI), where I’m the go-to mentor for 50+ first-generation and low-income college students at Harvard, Columbia, Middlebury, Boston College and beyond. I help each of them find a direction, build the relationships that open doors, and walk into recruiting with a clear roadmap and the confidence to use it.</p>
+<p style="margin: 0 0 16px">My path here has always run through people. At the International Institute of New England, I helped refugees and asylum-seekers find work by building relationships with local employers who could see their strengths. While teaching abroad in France, I became my school’s first-ever English teaching assistant and built its English program from scratch. Most recently, I did freelance research for an early-stage sustainable investment fund, profiling prospective investors and mapping who to reach out to, so the founder walked into every investor call prepared and ready to make real connections.</p>
 <p style="margin: 0">I studied Political Science at Boston College, with a minor in Managing for Social Impact and the Public Good, and spent time studying in Paris. Outside of work, I’m usually making something, from photography to gardening to wherever my curiosity leads me.</p>
 </div>
-<div class="portrait" style="justify-self: center">
+<div class="portrait" style="justify-self: center; position: relative">
 <img src="images/headshot.jpg" alt="Portrait of Tess Billo" style="display: block; width: 340px; height: 510px; object-fit: cover; object-position: 50% 50%">
 </div>
 </section>
 
 
 
-<section id="connection" style="padding: 0 0 112px; text-align: center">
+<section id="connection" style="padding: 0 0 112px; text-align: center; position: relative">
 <section id="more" class="two-col sky" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; padding: 112px 0; margin: 0 0 112px; text-align: start">
 <a href="experience.html" style="position: relative; display: flex; flex-direction: column; gap: 8px; padding: 40px 44px; text-decoration: none; color: #1c2541">
 <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible"><rect x="1.2" y="3" width="97.4" height="93.6" fill="#ffffff"></rect></svg>
@@ -150,9 +169,9 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 <span style="font-family: Jost, sans-serif; font-weight: 400; font-size: 28px; line-height: 1.15; letter-spacing: .12em; text-transform: uppercase; color: #1f2f5c; position: relative">Creative pursuits →</span>
 <span style="position: relative; font-size: 18px">I'm addicted to building and creating, both professionally and recreationally.</span>
 </a>
-</section><p style="margin: 0 0 28px; font-family: Jost, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: .3em; text-transform: uppercase; color: #545d78">What drives me</p>
+</section><img class="free leaf leaf-above" src="images/leaf.png" alt="" width="473" height="600" style="position: absolute; left: 534px; top: 462px; width: 51px; height: 61px; aspect-ratio: 473 / 600; display: block; transform: scaleX(-1) rotate(180deg); margin-left: 0px; margin-right: 0px"><p style="margin: 0 0 28px; font-family: Jost, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: .3em; text-transform: uppercase; color: #545d78">What drives me</p>
 <p style="margin: 0 auto; max-width: 22ch; font-weight: 300; font-size: clamp(30px, 4vw, 44px); line-height: 1.25; letter-spacing: .01em; color: #1f2f5c; width: 474px; height: 169px">Human connection is at the heart of everything I do.</p>
-<p style="margin: 32px auto 0; max-width: 60ch; font-size: 18px; line-height: 1.75">Whether it’s introducing a first-gen student to the people and paths that open doors, matching refugees and asylum-seekers with employers who see their strengths, or bringing 150 students across the country on to a call to learn together, the work is the same: helping people find each other, and the opportunities that follow.</p>
+<p style="margin: 32px auto 0; max-width: 60ch; font-size: 18px; line-height: 1.75">Whether it’s introducing a first-gen student to the people and paths that open doors, matching refugees and asylum-seekers with employers who see their strengths, or bringing 150 students across the country on to a call to learn together, the work is the same: helping people find each other, and the opportunities that follow.</p><img class="free leaf leaf-below" src="images/leaf.png" alt="" width="473" height="600" style="position: absolute; left: 534px; top: 970px; width: 52px; height: 64px; aspect-ratio: 473 / 600; display: block; transform: rotate(-1deg)">
 </section>
 
 
@@ -168,7 +187,7 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 <li style="padding: 8px 0; border-top: 1px solid rgba(31,47,92,.18)">Relationship building</li>
 <li style="padding: 8px 0; border-top: 1px solid rgba(31,47,92,.18)">Mentorship</li>
 <li style="padding: 8px 0; border-top: 1px solid rgba(31,47,92,.18)">Career coaching</li>
-<li style="padding: 8px 0; border-top: 1px solid rgba(31,47,92,.18)">Workshop.Facilitation</li>
+<li style="padding: 8px 0; border-top: 1px solid rgba(31,47,92,.18)">Workshop facilitation</li>
 </ul>
 </div>
 <div style="position: relative; padding: 30px 26px 26px">

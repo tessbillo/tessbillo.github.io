@@ -34,12 +34,30 @@ main.wrap, main section, main > div{max-width:100% !important}
 main.wrap{width:auto !important;height:auto !important}
 body *{max-width:100% !important}
 body section, body section > div{width:auto !important;height:auto !important;box-sizing:border-box}
+body header, body nav{width:auto !important;height:auto !important;box-sizing:border-box}
+img.leaf, img.vine{display:none !important}
+#connection img.leaf{display:block !important;position:static !important;width:44px !important;height:auto !important;margin:0 auto !important}
+#connection img.leaf-above{margin-bottom:24px !important}
+#connection img.leaf-below{margin-top:32px !important}
+#connection p{height:auto !important;width:auto !important}
 #education,#impact,#photos{padding-left:22px !important;padding-right:22px !important}
 #education > div,#impact > div{padding-left:0 !important;padding-right:0 !important}
-.photo-row img{height:200px !important}
-#photos{padding-top:24px !important}
+.photo-row{display:block !important;column-count:2;column-gap:12px}
+.photo-row img{height:auto !important;aspect-ratio:auto !important;object-fit:contain !important;margin:0 0 12px !important;break-inside:avoid}
+#impact,#photos{padding:0 !important}
+#photos{padding-top:0 !important;margin-bottom:48px !important}
+#education{padding-top:0 !important}
+#education h2{margin-left:0 !important;margin-right:0 !important}
 }
 @media (max-width:520px){main .board{grid-template-columns:minmax(0,1fr) !important}}
+@media (max-width:1100px){
+main .board{gap:20px !important;align-items:start}
+main .board figure{display:contents !important}
+main .board img[src$="wax-bust.jpg"]{order:1}
+main .board img[src$="wax-busts-table.jpg"]{order:2}
+main .board img[src$="wax-busts-window.jpg"]{order:3}
+main .board img{margin:0 !important}
+}
 </style>
 </head>
 <body>
@@ -55,15 +73,15 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 </div>
 </nav>
 
-<header style="text-align: center; padding: 72px 24px 72px">
+<header style="text-align: center; padding: 72px 24px 72px; height: 101px">
 <h1 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: .16em; text-transform: uppercase; color: #1f2f5c">Creative pursuits</h1>
-<p style="margin: 22px auto 0; max-width: 40ch; font-weight: 300; font-size: 21px; line-height: 1.5">Appreciating beauty when I can, creating it when I must.</p>
+<p style="margin: 22px auto 0; max-width: 40ch; font-weight: 300; font-size: 21px; line-height: 1.5">Appreciating beauty when I can, creating it when I must</p>
 
 </header>
 </div>
 
 
-<main class="wrap" style="max-width: 1120px; margin: 0 auto; padding: 80px 40px 112px; width: 1120px; height: 3587px; position: relative">
+<main class="wrap" style="max-width: 1120px; margin: 0 auto; padding: 80px 40px 112px; width: 1120px; height: 3569px; position: relative">
 <section style="margin-top: 0px">
 <div style="display: flex; align-items: baseline; gap: 20px; margin-bottom: 36px"><h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: .2em; text-transform: uppercase; color: #1f2f5c">Wax Sculpture</h2><span style="flex: 1; height: 1px; background: rgba(31,47,92,.3); align-self: center"></span></div>
 
@@ -82,7 +100,7 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 
 <img src="images/cherry-tomatoes.jpg" alt="" style="display: block; width: 601px; height: 451px; aspect-ratio: 4032 / 3024; object-fit: cover; object-position: 0% 50%"><img class="free" src="images/basil.jpg" alt="" style="position: absolute; left: 91px; top: 477px; display: block; width: 445px; height: 421px; aspect-ratio: 3024 / 4032; object-fit: cover; object-position: 50% 22.4833%"></div>
 
-<figure style="margin: 0; position: absolute; left: 61px; top: 3040px; width: 567px; height: 673px"><img src="images/bayonne-reflection.jpg" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 2259 / 2560"></figure><section style="margin-top: 112px">
+<section style="margin-top: 112px">
 <div style="display: flex; align-items: baseline; gap: 20px; margin-bottom: 36px"><h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: .2em; text-transform: uppercase; color: #1f2f5c">Photography</h2><span style="flex: 1; height: 1px; background: rgba(31,47,92,.3); align-self: center"></span></div>
 <div class="board" style="position: relative; height: 1000px">
 
@@ -90,15 +108,18 @@ body section, body section > div{width:auto !important;height:auto !important;bo
 
 <figure style="margin: 0; position: absolute; left: 0px; top: 608px; width: 607px; height: 551px"><img src="images/warehouse-crowd.jpg" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 2560 / 1920"></figure>
 <figure style="margin: 0; position: absolute; left: 0px; top: 18px; width: 507px"><img src="images/bayonne-golden-hour.jpg" alt="" style="display: block; width: 694px; height: 520px; aspect-ratio: 2560 / 1920"></figure>
-<figure style="margin: 0; position: absolute; left: 723px; top: 18px; width: 415px; height: 623px"><img src="images/museum-sunset.jpg" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 1920 / 2560"></figure></div>
-</section><img class="free" src="images/park-evening.jpg" alt="" width="1221" height="842" style="position: absolute; left: 662px; top: 3245px; max-width: 100%; height: 371px; display: block; object-fit: cover; width: 538px; aspect-ratio: 1221 / 842"></main>
+<figure style="margin: 0; position: absolute; left: 723px; top: 18px; width: 415px; height: 623px"><img src="images/museum-sunset.jpg" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 1920 / 2560"></figure>
+<figure style="margin: 0; position: absolute; left: 21px; top: 1140.4px; width: 567px; height: 673px"><img src="images/bayonne-reflection.jpg" alt="" style="display: block; width: 100%; height: auto; aspect-ratio: 2259 / 2560"></figure>
+<img class="free" src="images/park-evening.jpg" alt="" width="1221" height="842" style="position: absolute; left: 622px; top: 1345.4px; max-width: 100%; height: 371px; display: block; object-fit: cover; width: 538px; aspect-ratio: 1221 / 842"></div>
+</section></main>
 
 
-<section id="contact" class="wrap two-col sky" style="max-width: 1120px; margin: 0 auto; padding: 80px 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end">
-<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); line-height: 1; letter-spacing: .12em; text-transform: uppercase; color: #1f2f5c">Let’s talk</h2>
+<section id="contact" class="wrap two-col sky" style="max-width: 1120px; margin: 0 auto; padding: 88px 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: end">
+<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: clamp(40px, 6vw, 68px); line-height: 1; letter-spacing: .12em; text-transform: uppercase; color: #1f2f5c">Let’s talk</h2>
 <div style="display: flex; flex-direction: column; font-size: 22px; line-height: 1.2">
 <a href="mailto:tessbillo9@gmail.com" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); text-decoration: none">tessbillo9@gmail.com <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Email</small></a>
-<a href="https://www.linkedin.com/in/tess-billo/" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); border-bottom: 1px solid rgba(31,47,92,.3); text-decoration: none">LinkedIn <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Profile ↗</small></a>
+<a href="https://www.linkedin.com/in/tess-billo/" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); text-decoration: none">LinkedIn <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Profile ↗</small></a>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(31,47,92,.3); border-bottom: 1px solid rgba(31,47,92,.3)">Boston, Massachusetts <small style="font-family: Jost, sans-serif; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #545d78">Based in</small></div>
 </div>
 </section>
 
